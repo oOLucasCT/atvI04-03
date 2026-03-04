@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    <div class="caixa">
+        
+        <h1>Login</h1>
+        Usuário: <input type="text" id="usuario"><br><br>
+        Senha: <input type="password" id="senha"><br><br>
+        <button onclick="enviar()" class="botao"> Enviar </button>
+    </div>
+
+    <script>
+        let usuarioTrue = "admin";
+        let senhaTrue = "1234";
+        function enviar(){
+            let usuario = document.getElementById("usuario").value;   
+            let senha = document.getElementById("senha").value;
+            
+            if (usuario == usuarioTrue && senha == senhaTrue){ 
+                window.location.href="index2.html";
+            }
+            else{
+                alert("Usuário ou senha incorretos");
+            }
+        }
+
+    </script>
+
+</body>
+
+</html>

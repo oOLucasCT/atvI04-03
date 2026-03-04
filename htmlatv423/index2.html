@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+            color: yellow;
+        }
+
+        .caixa{
+            text-align: center;
+            margin: auto;
+            
+            background-color: rgba(75, 70, 70, 0.068);
+            width: 500px;
+            height: 500px;
+            height: auto ;
+            transition: all 3s;
+        }
+        .caixa:hover{
+            height: 600px;
+            width: 600px;;
+        }
+    </style>
+
+    <link rel="stylesheet" href="index.html" >
+</head>
+<body>
+
+    
+    <div class="caixa">
+    <h1>Empresa Entertainment</h1>
+    <h2 id="nome">Bem-Vindo(a) </h2>
+    <h3>Visualiza seu ponto e agenda: </h3> 
+    <button class="b" onclick="ponto()" >Ponto</button>
+    <button class="b" onclick="agenda()">Agenda</button>
+    <button class="b" onclick="voltar()">Voltar</button>
+    <h3 id="mensagem"></h3>
+    <div class></div>
+    </div>
+
+    <script>
+        let usuario = document.getElementById.href="index.html"("usuario");
+        let nome = document.getElementById("nome").innerHTML="Bem Vindo(a) " + (usuario);
+
+        function ponto(){
+            let mensagem = document.getElementById("mensagem").innerHTML="valide seu ponto (se houver erro comunique ao suporte)";
+            
+
+        }
+
+        function agenda(){
+            let mensagem = document.getElementById("mensagem").innerHTML="confira os dias de folga e feriados, e solicite slterações se preciso";
+        }
+
+        function voltar(){ 
+                window.location.href="index.html";
+        }   
+        
+        
+
+    </script>
+</body>   
+</html>
